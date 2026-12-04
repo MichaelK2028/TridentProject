@@ -1,0 +1,67 @@
+{
+  "_about": "Quick Demo settings. Change them from the terminal: python3 delivery_controller.py --demo-setup   or   --demo-set KEY=VALUE",
+  "schema": 3,
+  "hardware": {
+    "i2c_bus": 1,
+    "i2c_address": 64,
+    "channel": 12,
+    "frequency_hz": 50,
+    "neutral_duty": 5780,
+    "forward_below_neutral": true
+  },
+  "motion": {
+    "MAX_CONTINUOUS_MOTOR_TIME": 3.0,
+    "max_duty_offset": 800,
+    "frame_timeout_s": 0.5,
+    "dry_run_max_run_s": 15.0,
+    "dry_run_final_eject_s": 1.0,
+    "confirm_frames": 3,
+    "next_confirm_frames": 5,
+    "first_look_s": 1.5,
+    "detect_tolerance_fraction": 0.35,
+    "lane_tolerance_fraction": 0.6,
+    "final_absent_frames": 6,
+    "min_extent_ratio": 0.75,
+    "min_extent_ratio_clipped": 0.9,
+    "step_s": 0.06,
+    "step_settle_s": 0.1,
+    "step_look_s": 0.15,
+    "allow_top_bottom_edge": true
+  },
+  "profiles": {
+    "beginning": {
+      "forward_duty": 5600,
+      "reverse_duty": 6100
+    },
+    "middle": {
+      "forward_duty": 5600,
+      "reverse_duty": 6100
+    },
+    "end": {
+      "forward_duty": 5600,
+      "reverse_duty": 6100
+    }
+  },
+  "regions": {
+    "middle_starts_at_s": null,
+    "end_starts_at_s": null
+  },
+  "travel": {
+    "forward_budget_s": null,
+    "final_eject_s": null,
+    "reverse_budget_s": null,
+    "forward_budget_source": null,
+    "final_eject_source": null
+  },
+  "retraction": {
+    "auto_retract_enabled": false,
+    "_note": "Quick Demo never retracts automatically; use motor_test.py"
+  },
+  "camera": {
+    "red_signature": 1,
+    "green_signature": 2,
+    "yellow_signature": 3,
+    "motion_axis": "x",
+    "motion_direction": -1
+  }
+}

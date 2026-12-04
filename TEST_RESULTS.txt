@@ -1,0 +1,148 @@
+simulation_test.py results — 2026-12-03 — Python 3.13.18, no hardware, fake rclpy/pixy
+
+test_all_39_arrangements (__main__.TestArrangements.test_all_39_arrangements) ... ok
+test_block_already_visible_at_startup (__main__.TestArrangements.test_block_already_visible_at_startup) ... ok
+test_no_blocks_loaded_is_refused_without_motion (__main__.TestArrangements.test_no_blocks_loaded_is_refused_without_motion) ... ok
+test_touching_same_colour_counted_individually (__main__.TestArrangements.test_touching_same_colour_counted_individually) ... ok
+test_invalid_data_and_signature (__main__.TestCameraLogic.test_invalid_data_and_signature) ... ok
+test_merged_same_colour_blob_leading_block_full (__main__.TestCameraLogic.test_merged_same_colour_blob_leading_block_full) ... ok
+test_partial_blocks_rejected (__main__.TestCameraLogic.test_partial_blocks_rejected) ... ok
+test_tracking_index_change_is_not_a_new_block (__main__.TestCameraLogic.test_tracking_index_change_is_not_a_new_block) ... ok
+test_calibration_adjusts_in_correct_direction (__main__.TestDutyCycleRegression.test_calibration_adjusts_in_correct_direction) ... ok
+test_channel_change_takes_effect_immediately (__main__.TestDutyCycleRegression.test_channel_change_takes_effect_immediately) ... ok
+test_every_bounded_movement_ends_neutral (__main__.TestDutyCycleRegression.test_every_bounded_movement_ends_neutral) ... ok
+test_exception_during_movement_writes_neutral (__main__.TestDutyCycleRegression.test_exception_during_movement_writes_neutral) ... ok
+test_failed_neutral_is_a_physical_cutoff_fault (__main__.TestDutyCycleRegression.test_failed_neutral_is_a_physical_cutoff_fault) ... ok
+test_forward_below_and_reverse_above_neutral_accepted (__main__.TestDutyCycleRegression.test_forward_below_and_reverse_above_neutral_accepted) ... ok
+test_forward_neutral_reverse_exact_values (__main__.TestDutyCycleRegression.test_forward_neutral_reverse_exact_values) ... ok
+test_neutral_readback_mismatch_is_a_fault (__main__.TestDutyCycleRegression.test_neutral_readback_mismatch_is_a_fault) ... ok
+test_quantisation_helper_matches_library (__main__.TestDutyCycleRegression.test_quantisation_helper_matches_library) ... ok
+test_startup_writes_only_neutral_5780_on_channel_12_at_50hz (__main__.TestDutyCycleRegression.test_startup_writes_only_neutral_5780_on_channel_12_at_50hz) ... ok
+test_arrival_at_wrong_station (__main__.TestFaults.test_arrival_at_wrong_station) ... ok
+test_camera_disconnection (__main__.TestFaults.test_camera_disconnection) ... ok
+test_camera_silent_timeout (__main__.TestFaults.test_camera_silent_timeout) ... ok
+test_ctrl_c (__main__.TestFaults.test_ctrl_c) ... ok
+test_false_detection_single_frame (__main__.TestFaults.test_false_detection_single_frame) ... ok
+test_final_block_uncertain (__main__.TestFaults.test_final_block_uncertain) ... ok
+test_home_not_confirmed_refused (__main__.TestFaults.test_home_not_confirmed_refused) ... ok
+test_invalid_signature (__main__.TestFaults.test_invalid_signature) ... ok
+test_manual_stop_key (__main__.TestFaults.test_manual_stop_key) ... ok
+test_missing_calibration_refused (__main__.TestFaults.test_missing_calibration_refused) ... ok
+test_navigation_contact_lost_while_unloading (__main__.TestFaults.test_navigation_contact_lost_while_unloading) ... ok
+test_navigation_failure (__main__.TestFaults.test_navigation_failure) ... ok
+test_position_uncertainty (__main__.TestFaults.test_position_uncertainty) ... ok
+test_restart_with_uncertain_position (__main__.TestFaults.test_restart_with_uncertain_position) ... ok
+test_runtime_limit_when_next_block_never_appears (__main__.TestFaults.test_runtime_limit_when_next_block_never_appears) ... ok
+test_temporary_detection_loss (__main__.TestFaults.test_temporary_detection_loss) ... ok
+test_fresh_defaults (__main__.TestMigration.test_fresh_defaults) ... ok
+test_migration_pure_function_idempotent (__main__.TestMigration.test_migration_pure_function_idempotent) ... ok
+test_recalibrated_green_is_never_overwritten (__main__.TestMigration.test_recalibrated_green_is_never_overwritten) ... ok
+test_v1_config_migrates (__main__.TestMigration.test_v1_config_migrates) ... ok
+test_v2_config_gets_green_default_and_keeps_everything (__main__.TestMigration.test_v2_config_gets_green_default_and_keeps_everything) ... ok
+test_direction_change_has_neutral_and_delay (__main__.TestMotorAndRetraction.test_direction_change_has_neutral_and_delay) ... ok
+test_forward_limit_enforced (__main__.TestMotorAndRetraction.test_forward_limit_enforced) ... ok
+test_full_extension_then_retraction (__main__.TestMotorAndRetraction.test_full_extension_then_retraction) ... ok
+test_partial_extension_then_retraction (__main__.TestMotorAndRetraction.test_partial_extension_then_retraction) ... ok
+test_stop_failure_latches_fault (__main__.TestMotorAndRetraction.test_stop_failure_latches_fault) ... ok
+test_attached_mode_enforces_time_budget (__main__.TestMotorTestConsole.test_attached_mode_enforces_time_budget) ... ok
+test_attached_without_budget_needs_explicit_yes (__main__.TestMotorTestConsole.test_attached_without_budget_needs_explicit_yes) ... ok
+test_free_mode_commands (__main__.TestMotorTestConsole.test_free_mode_commands) ... ok
+test_invalid_values_refused (__main__.TestMotorTestConsole.test_invalid_values_refused) ... ok
+test_measure_budget_in_demo_steps (__main__.TestMotorTestConsole.test_measure_budget_in_demo_steps) ... ok
+test_measure_budget_saves_measured_value (__main__.TestMotorTestConsole.test_measure_budget_saves_measured_value) ... ok
+test_measure_eject_saves_measured_value (__main__.TestMotorTestConsole.test_measure_eject_saves_measured_value) ... ok
+test_parse (__main__.TestMotorTestConsole.test_parse) ... ok
+test_cumulative_limit_not_reset_by_detections (__main__.TestOrderingAndLimits.test_cumulative_limit_not_reset_by_detections) ... ok
+test_motor_never_moves_while_navigating (__main__.TestOrderingAndLimits.test_motor_never_moves_while_navigating) ... ok
+test_stop_written_before_any_nonessential_work (__main__.TestOrderingAndLimits.test_stop_written_before_any_nonessential_work) ... ok
+test_all_39_arrangements_with_pixy1_frame (__main__.TestOriginalPixy.test_all_39_arrangements_with_pixy1_frame) ... ok
+test_auto_detection_falls_back_from_pixy2_to_pixy1 (__main__.TestOriginalPixy.test_auto_detection_falls_back_from_pixy2_to_pixy1)
+Pixy2 library installed but the camera does not answer the Pixy2 protocol (original Pixy). ... ok
+test_auto_detection_reports_a_real_pixy2 (__main__.TestOriginalPixy.test_auto_detection_reports_a_real_pixy2) ... ok
+test_first_block_failure_explains_why (__main__.TestOriginalPixy.test_first_block_failure_explains_why) ... ok
+test_first_block_failure_with_no_blocks_at_all (__main__.TestOriginalPixy.test_first_block_failure_with_no_blocks_at_all) ... ok
+test_forced_model (__main__.TestOriginalPixy.test_forced_model) ... ok
+test_garbage_data_means_wrong_library (__main__.TestOriginalPixy.test_garbage_data_means_wrong_library)
+What the robot showed: x=32916 w=65496 h=65397 from the original-Pixy library. ... ok
+test_garbage_from_pixy1_library_falls_back_to_working_pixy2 (__main__.TestOriginalPixy.test_garbage_from_pixy1_library_falls_back_to_working_pixy2) ... ok
+test_library_classification_without_importing (__main__.TestOriginalPixy.test_library_classification_without_importing) ... ok
+test_library_found_on_python_path (__main__.TestOriginalPixy.test_library_found_on_python_path)
+A Pixy2 module installed in site-packages / the venv is found too. ... ok
+test_missing_library_named (__main__.TestOriginalPixy.test_missing_library_named) ... ok
+test_no_camera_answers (__main__.TestOriginalPixy.test_no_camera_answers) ... ok
+test_pixy1_communication_failure_is_a_camera_error (__main__.TestOriginalPixy.test_pixy1_communication_failure_is_a_camera_error) ... ok
+test_pixy1_coordinate_bounds (__main__.TestOriginalPixy.test_pixy1_coordinate_bounds) ... ok
+test_pixy1_initialisation_and_block_structure (__main__.TestOriginalPixy.test_pixy1_initialisation_and_block_structure) ... ok
+test_relaxed_full_visibility_and_rejection_diagnostics (__main__.TestOriginalPixy.test_relaxed_full_visibility_and_rejection_diagnostics) ... ok
+test_encode_decode (__main__.TestProtocol.test_encode_decode) ... ok
+test_request_gate (__main__.TestProtocol.test_request_gate) ... ok
+test_standalone_wrong_station (__main__.TestProtocol.test_standalone_wrong_station) ... ok
+test_all_39_arrangements (__main__.TestQuickDemo.test_all_39_arrangements) ... ok
+test_camera_dropout_during_final_ejection (__main__.TestQuickDemo.test_camera_dropout_during_final_ejection) ... ok
+test_camera_stall (__main__.TestQuickDemo.test_camera_stall) ... ok
+test_continuous_runtime_timeout (__main__.TestQuickDemo.test_continuous_runtime_timeout) ... ok
+test_ctrl_c_writes_neutral (__main__.TestQuickDemo.test_ctrl_c_writes_neutral) ... ok
+test_cumulative_travel_budget (__main__.TestQuickDemo.test_cumulative_travel_budget) ... ok
+test_diagnostics_printed_after_neutral (__main__.TestQuickDemo.test_diagnostics_printed_after_neutral) ... ok
+test_dry_run_needs_no_settings_and_never_energises (__main__.TestQuickDemo.test_dry_run_needs_no_settings_and_never_energises) ... ok
+test_duty_follows_estimated_crank_position_without_stopping (__main__.TestQuickDemo.test_duty_follows_estimated_crank_position_without_stopping) ... ok
+test_emergency_stop_key (__main__.TestQuickDemo.test_emergency_stop_key) ... ok
+test_final_block_not_ejected_within_limit (__main__.TestQuickDemo.test_final_block_not_ejected_within_limit) ... ok
+test_final_limit_too_short_to_reach_single_block (__main__.TestQuickDemo.test_final_limit_too_short_to_reach_single_block) ... ok
+test_first_block_not_fully_visible_faults_without_moving (__main__.TestQuickDemo.test_first_block_not_fully_visible_faults_without_moving) ... ok
+test_first_block_read_without_any_motor_movement (__main__.TestQuickDemo.test_first_block_read_without_any_motor_movement) ... ok
+test_front_block_dropout_with_second_block_visible_is_not_a_delivery (__main__.TestQuickDemo.test_front_block_dropout_with_second_block_visible_is_not_a_delivery)
+The failure seen in the real demo: the front block flickers out and the block behind it ... ok
+test_home_must_be_confirmed (__main__.TestQuickDemo.test_home_must_be_confirmed) ... ok
+test_merged_same_colour_blobs_counted_individually (__main__.TestQuickDemo.test_merged_same_colour_blobs_counted_individually) ... ok
+test_motor_commanded_but_blocks_stationary_is_never_a_delivery (__main__.TestQuickDemo.test_motor_commanded_but_blocks_stationary_is_never_a_delivery) ... ok
+test_motor_runs_continuously_while_camera_is_scanned (__main__.TestQuickDemo.test_motor_runs_continuously_while_camera_is_scanned) ... ok
+test_navigation_faults (__main__.TestQuickDemo.test_navigation_faults) ... ok
+test_neutral_failure_latches_disconnect_fault (__main__.TestQuickDemo.test_neutral_failure_latches_disconnect_fault) ... ok
+test_neutral_written_on_the_detection_frame (__main__.TestQuickDemo.test_neutral_written_on_the_detection_frame) ... ok
+test_no_automatic_retraction (__main__.TestQuickDemo.test_no_automatic_retraction) ... ok
+test_powered_demo_needs_travel_values (__main__.TestQuickDemo.test_powered_demo_needs_travel_values) ... ok
+test_premature_recognition_rejected_until_position_reached (__main__.TestQuickDemo.test_premature_recognition_rejected_until_position_reached) ... ok
+test_restart_during_movement (__main__.TestQuickDemo.test_restart_during_movement) ... ok
+test_second_block_fully_visible_before_unloading (__main__.TestQuickDemo.test_second_block_fully_visible_before_unloading)
+Wider view: the second block is ALREADY fully visible behind the first one. ... ok
+test_three_identical_and_repeated_colours (__main__.TestQuickDemo.test_three_identical_and_repeated_colours) ... ok
+test_unknown_signature (__main__.TestQuickDemo.test_unknown_signature) ... ok
+test_defaults_prepopulated (__main__.TestQuickDemoConfig.test_defaults_prepopulated) ... ok
+test_direct_entry_enables_powered_demo (__main__.TestQuickDemoConfig.test_direct_entry_enables_powered_demo) ... ok
+test_duty_validation (__main__.TestQuickDemoConfig.test_duty_validation) ... ok
+test_hand_entered_values_are_provisional_measured_are_not (__main__.TestQuickDemoConfig.test_hand_entered_values_are_provisional_measured_are_not) ... ok
+test_invalid_entries_refused_and_not_saved (__main__.TestQuickDemoConfig.test_invalid_entries_refused_and_not_saved) ... ok
+test_old_step_based_file_upgraded (__main__.TestQuickDemoConfig.test_old_step_based_file_upgraded) ... ok
+test_previously_entered_values_labelled_provisional (__main__.TestQuickDemoConfig.test_previously_entered_values_labelled_provisional) ... ok
+test_seeded_from_existing_config_json (__main__.TestQuickDemoConfig.test_seeded_from_existing_config_json) ... ok
+test_shipped_demo_config_matches_defaults (__main__.TestQuickDemoConfig.test_shipped_demo_config_matches_defaults) ... ok
+test_all_39_arrangements_with_close_camera (__main__.TestRealCameraGeometry.test_all_39_arrangements_with_close_camera) ... ok
+test_close_camera_protections_still_hold (__main__.TestRealCameraGeometry.test_close_camera_protections_still_hold) ... ok
+test_real_readings_first_block_confirmed (__main__.TestRealCameraGeometry.test_real_readings_first_block_confirmed) ... ok
+test_real_readings_now_accepted_every_frame (__main__.TestRealCameraGeometry.test_real_readings_now_accepted_every_frame) ... ok
+test_driver_matches_manual_python (__main__.TestRealDriverAgainstManualCommands.test_driver_matches_manual_python) ... ok
+test_full_delivery_over_protocol (__main__.TestRosHandshakeFakeRclpy.test_full_delivery_over_protocol) ... ok
+test_green_custom_route (__main__.TestRosHandshakeFakeRclpy.test_green_custom_route) ... ok
+test_green_disabled_faults_safely (__main__.TestRosHandshakeFakeRclpy.test_green_disabled_faults_safely) ... ok
+test_green_uses_exact_blue_branch_moves (__main__.TestRosHandshakeFakeRclpy.test_green_uses_exact_blue_branch_moves) ... ok
+test_navigation_action_failure_faults_controller (__main__.TestRosHandshakeFakeRclpy.test_navigation_action_failure_faults_controller) ... ok
+test_quick_demo_red_green_yellow_over_protocol (__main__.TestRosHandshakeFakeRclpy.test_quick_demo_red_green_yellow_over_protocol) ... ok
+test_red_and_yellow_routes_unchanged (__main__.TestRosHandshakeFakeRclpy.test_red_and_yellow_routes_unchanged) ... ok
+test_stale_and_unauthorised_requests_rejected (__main__.TestRosHandshakeFakeRclpy.test_stale_and_unauthorised_requests_rejected) ... ok
+test_three_colours_with_green_on_blue_branch (__main__.TestRosHandshakeFakeRclpy.test_three_colours_with_green_on_blue_branch) ... ok
+test_continuous_push_reproduces_the_robot_failure (__main__.TestStepUnloading.test_continuous_push_reproduces_the_robot_failure) ... ok
+test_front_block_falls_within_the_first_step (__main__.TestStepUnloading.test_front_block_falls_within_the_first_step)
+Robot run 2026-12-03 (2nd): the yellow front block fell during the first push, before any ... ok
+test_step_settings_from_terminal (__main__.TestStepUnloading.test_step_settings_from_terminal) ... ok
+test_steps_dead_motor_and_stuck_row (__main__.TestStepUnloading.test_steps_dead_motor_and_stuck_row) ... ok
+test_steps_default_geometry_all_arrangements (__main__.TestStepUnloading.test_steps_default_geometry_all_arrangements) ... ok
+test_steps_deliver_every_arrangement_on_the_robot (__main__.TestStepUnloading.test_steps_deliver_every_arrangement_on_the_robot) ... ok
+test_steps_flicker_and_operator_stop (__main__.TestStepUnloading.test_steps_flicker_and_operator_stop) ... ok
+test_steps_one_block_per_delivery (__main__.TestStepUnloading.test_steps_one_block_per_delivery)
+At each accepted 'next block', exactly one block has fallen since the previous one. ... ok
+
+----------------------------------------------------------------------
+Ran 134 tests in 38.572s
+
+OK
